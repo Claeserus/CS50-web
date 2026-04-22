@@ -1,0 +1,137 @@
+/* =========================================
+   1. BASE STYLES (Shared)
+   ========================================= */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 30px;
+    gap: 15px;
+    font-size: 13px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+}
+
+/* =========================================
+   2. MAIN SEARCH PAGE STYLES
+   ========================================= */
+#main-search-page .center-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+    margin-top: 10vh; 
+}
+
+#main-search-page h1 {
+    font-size: 110px;
+    margin: 0;
+}
+
+#main-search-page input[type="text"] {
+    width: 600px;
+    padding: 10px 20px;
+    border-radius: 24px; 
+    border: 1px solid #dfe1e5;
+}
+
+/* =========================================
+   3. ADVANCED SEARCH PAGE STYLES
+   ========================================= */
+
+#advanced-search-page {
+    display: block; 
+    text-align: left;
+}
+
+/* Header Section */
+#advanced-search-page .header-area {
+    display: block;
+}
+
+/* GOOGLE LOGO: 25px in, 25px down */
+#advanced-search-page #small {
+    width: 92px;
+    height: auto;
+    display: block; 
+    margin-left: 25px;   
+    margin-top: 25px;    
+}
+
+/* ADVANCED SEARCH HEADING: Pushed in 45px */
+#advanced-search-page #advanced {
+    color: #d93025; 
+    font-size: 20px;
+    font-weight: normal;
+    display: block;
+    margin-left: 45px;   /* The magic number for alignment */
+    margin-top: 35px;    
+    margin-bottom: 20px;
+}
+
+#advanced-search-page hr {
+    border: 0;
+    border-top: 1px solid #ebebeb;
+    margin: 0 0 30px 0;
+}
+
+/* THE FORM: Now perfectly aligned with the heading above */
+#advanced-search-page .form-container {
+    padding-left: 45px; /* Matches the heading's 45px margin */
+}
+
+#advanced-search-page .section-title {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Grid Layout for Form Rows */
+#advanced-search-page .input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#advanced-search-page label {
+    width: 200px; /* Fixed column width for labels */
+    font-size: 13px;
+    color: #333;
+    flex-shrink: 0;
+}
+
+/* Square Inputs */
+#advanced-search-page input[type="text"] {
+    width: 580px;
+    height: 25px;
+    border-radius: 1px; 
+    border: 1px solid #d9d9d9;
+    padding: 1px 8px;
+}
+
+/* Button Alignment: Align with the inputs, not the labels */
+#advanced-search-page .button-row {
+    margin-left: 200px; 
+    margin-top: 25px;
+}
+
+#advanced-search-page .advanced-btn {
+    background-color: #4d90fe;
+    border: 1px solid #3079ed;
+    color: white;
+    font-weight: bold;
+    font-size: 11px;
+    height: 30px;
+    padding: 0 12px;
+    border-radius: 2px;
+    cursor: pointer;
+}
